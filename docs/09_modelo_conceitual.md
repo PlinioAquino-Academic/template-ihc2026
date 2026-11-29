@@ -71,8 +71,8 @@ Lucas (P02) encontra uma mochila em uma área de circulação enquanto vai para 
 | > Informar dados da solicitação | D: Qual é o seu **nome**, seu **telefone** e qual **comprovante de propriedade** você pode apresentar?<br>U: Meu nome é Camila. Vou informar meu telefone e enviar uma foto antiga minha com a mochila.<br>D: Sua **solicitação de recuperação** foi enviada. | Fornecer informações para verificar a propriedade do objeto. |
 | **Verificar propriedade do item (Marina P03)** | U: Quero consultar a **solicitação de recuperação** da Camila.<br>D: Estes são os **dados da solicitação** e o **comprovante de propriedade** apresentado. | Auxiliar a funcionária na verificação da propriedade. |
 | > Examinar comprovante de propriedade | U: O **comprovante de propriedade** corresponde ao objeto encontrado. | Verificar a correspondência antes da devolução física. |
-| **Acompanhar solicitação (Camila P01)** | D: Temos uma **novidade sobre sua solicitação**.<br>U: Quero consultar minhas solicitações. | Comunicar uma atualização à usuária. |
-| > Consultar retorno da solicitação | D: Consulte o **retorno da solicitação** de recuperação da mochila.<br>U: Vou ao setor de **achados e perdidos** para retirar meu item. | Orientar a usuária sobre a continuidade da recuperação. |
+| **Acompanhar solicitação (Camila P01)** | D: Temos uma novidade sobre sua **solicitação**.<br>U: Quero consultar minhas solicitações. | Comunicar uma atualização à usuária. |
+| > Consultar retorno da solicitação | D: Consulte o retorno da **solicitação** de recuperação da mochila.<br>U: Vou ao setor de achados e perdidos para retirar meu item. | Orientar a usuária sobre a continuidade da recuperação. |
 
 
 ## 3. Mapa de objetivos
