@@ -64,7 +64,7 @@ Lucas (P02) encontra uma mochila em uma área de circulação enquanto vai para 
 | **Registrar item encontrado (Lucas P02)** | U: Encontrei uma **item perdido** no campus e quero registrá-lo. | Iniciar o registro do objeto encontrado. |
 | > Informar dados do item | D: Qual é a **categoria**, a **descrição** e o **local** onde encontrou o item?<br>U: É uma mochila vermelha da Nike, encontrada no prédio K. | Fornecer informações para identificação do objeto. |
 | > Complementar dados do item | D: Você pode adicionar uma **foto do item** para facilitar sua identificação.<br>U: Vou adicionar uma foto da mochila.<br>D: O **item foi registrado**. | Facilitar o reconhecimento do objeto e confirmar o registro. |
-| **Buscar item perdido (Camila P01)** | U: Perdi minha **mochila** e quero encontrá-la. | Iniciar a busca pelo objeto perdido. |
+| **Buscar item perdido (Camila P01)** | U: Perdi minha mochila, e quero encontrá-la. | Iniciar a busca pelo objeto perdido. |
 | > Informar critérios de busca | D: Em qual **local** e em qual **data** você acredita ter perdido o item?<br>U: No prédio K, ontem.<br>D: Estes são os **itens encontrados** que correspondem à sua busca. | Restringir os resultados conforme as informações fornecidas. |
 | > Examinar itens encontrados | U: Esse **item perdido**, parece ser da minha mochila. Quero saber mais sobre esse item.<br>D: Esta é a **descrição do item** e o **local onde foi encontrado**.<br>U: É a minha mochila. | Permitir o reconhecimento do objeto perdido. |
 | **Solicitar recuperação do item (Camila P01)** | U: Quero solicitar a **recuperação do item perdido**, minha mochila. | Iniciar a solicitação de recuperação. |
