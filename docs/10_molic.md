@@ -25,15 +25,15 @@ Modele também rupturas plausíveis: entrada inválida, falha de processamento, 
 
 ## M01 — {{nome do cenário/objetivo}}
 
-**Autor(a):** {{nome — matrícula}}  
-**Cenário de interação de origem:** {{CI01}}  
-**Objetivo(s):** {{O01}}  
+**Autor(a):** Karen Moraes, 221210867
+**Cenário de interação de origem:** CI01
+**Objetivo(s):** O01
 **Tarefa(s) relacionada(s):** {{T01}}  
 **Signos relevantes:** {{...}}
 
 ### Diagrama
 
-![MoLIC M01](../assets/10_molic/molic_m01.svg)
+![MoLIC M01](../assets/10_molic/molic.png)
 
 **Fonte editável:** {{adicione aqui o link para o arquivo `.drawio`, `.svg` editável ou outro formato utilizado pela equipe}}
 
