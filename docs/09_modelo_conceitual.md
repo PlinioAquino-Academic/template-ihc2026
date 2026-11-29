@@ -57,13 +57,13 @@ Lucas (P02) encontra uma mochila em uma área de circulação enquanto vai para 
 
 | Tópico > subtópico | Falas e signos envolvidos | Intenção/efeito esperado |
 |---|---|---|
-| **Registrar item encontrado (Lucas P02)** | U: Encontrei uma **mochila** no campus e quero registrá-la. | Iniciar o registro do objeto encontrado. |
+| **Registrar item encontrado (Lucas P02)** | U: Encontrei uma **item perdido** no campus e quero registrá-lo. | Iniciar o registro do objeto encontrado. |
 | > Informar dados do item | D: Qual é a **categoria**, a **descrição** e o **local** onde encontrou o item?<br>U: É uma mochila vermelha da Nike, encontrada no prédio K. | Fornecer informações para identificação do objeto. |
 | > Complementar dados do item | D: Você pode adicionar uma **foto do item** para facilitar sua identificação.<br>U: Vou adicionar uma foto da mochila.<br>D: O **item foi registrado**. | Facilitar o reconhecimento do objeto e confirmar o registro. |
 | **Buscar item perdido (Camila P01)** | U: Perdi minha **mochila** e quero encontrá-la. | Iniciar a busca pelo objeto perdido. |
 | > Informar critérios de busca | D: Em qual **local** e em qual **data** você acredita ter perdido o item?<br>U: No prédio K, ontem.<br>D: Estes são os **itens encontrados** que correspondem à sua busca. | Restringir os resultados conforme as informações fornecidas. |
-| > Examinar itens encontrados | U: Essa **foto** parece ser da minha mochila. Quero saber mais sobre esse item.<br>D: Esta é a **descrição do item** e o **local onde foi encontrado**.<br>U: É a minha mochila. | Permitir o reconhecimento do objeto perdido. |
-| **Solicitar recuperação do item (Camila P01)** | U: Quero solicitar a **recuperação da mochila**. | Iniciar a solicitação de recuperação. |
+| > Examinar itens encontrados | U: Esse **item perdido**, parece ser da minha mochila. Quero saber mais sobre esse item.<br>D: Esta é a **descrição do item** e o **local onde foi encontrado**.<br>U: É a minha mochila. | Permitir o reconhecimento do objeto perdido. |
+| **Solicitar recuperação do item (Camila P01)** | U: Quero solicitar a **recuperação do item perdido**, minha mochila. | Iniciar a solicitação de recuperação. |
 | > Informar dados da solicitação | D: Qual é o seu **nome**, seu **telefone** e qual **comprovante de propriedade** você pode apresentar?<br>U: Meu nome é Camila. Vou informar meu telefone e enviar uma foto antiga minha com a mochila.<br>D: Sua **solicitação de recuperação** foi enviada. | Fornecer informações para verificar a propriedade do objeto. |
 | **Acompanhar solicitação (Camila P01)** | D: Temos uma **novidade sobre sua solicitação**.<br>U: Quero consultar minhas solicitações. | Comunicar uma atualização à usuária. |
 | > Consultar retorno da solicitação | D: Consulte o **retorno da solicitação** de recuperação da mochila.<br>U: Vou ao setor de **achados e perdidos** para retirar meu item. | Orientar a usuária sobre a continuidade da recuperação. |
