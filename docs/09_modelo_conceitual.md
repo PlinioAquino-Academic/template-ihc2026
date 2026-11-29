@@ -107,6 +107,9 @@ Consolide as informações em **uma tabela única**.
 | Item (I) | local do achado | domínio | Local onde o item foi encontrado | Texto | Local válido no campus | — | Disponibilizar lista de locais | Permitir alteração do local |
 | Item (I) | foto | domínio | Imagem do item encontrado | Imagem | Formato de imagem válido; opcional | — | Exibir prévia da foto | Permitir substituir ou remover a foto |
 | Item (I) | confirmação de registro | aplicação | Informação de que o item foi registrado | Texto | — | — | — | — |
+| Item (I) | data do achado | domínio | Data em que o item foi encontrado | Data | Não pode ser futura | Data atual | Impedir seleção de datas futuras | Permitir alteração da data |
+| Item (I) | contato | domínio | Contato de quem encontrou o item | Texto | Formato válido | — | Validar formato do contato | Permitir correção do contato |
+| Item (I) | observações | domínio | Informações complementares sobre o item | Texto | Opcional | — | — | Permitir edição |
 | Busca (B) | local da perda | domínio | Local onde o usuário acredita ter perdido o item | Texto | — | — | — | — |
 | Busca (B) | data da perda | domínio | Data em que o usuário acredita ter perdido o item | Data | — | — | — | — |
 | Busca (B) | itens encontrados | aplicação | Itens correspondentes aos critérios de busca informados | Lista de I | — | — | — | — |
@@ -135,15 +138,22 @@ Consolide as informações em **uma tabela única**.
 ## Síntese
 
 Quais objetivos/tópicos/signos deverão necessariamente aparecer nos diagramas MoLIC?
+Os diagramas MoLIC da Entrega 10 deverão representar os objetivos de:
+- registrar item encontrado
+- buscar item perdido
+- consultar detalhes do item
+- solicitar sua recuperação
+- verificar a propriedade
+- acompanhar a solicitação
 
 ## Checklist
 
-- [ ] Cenários de interação mostram alterações em relação aos cenários de problema.
-- [ ] Cada solução individual identifica autor e cenário de origem.
-- [ ] Tópicos/falas/signos são coerentes com objetivos do usuário.
-- [ ] Mapas individuais foram consolidados.
-- [ ] O esquema de signos está em uma tabela única e sem duplicações conceituais.
-- [ ] Nomes de objetivos/signos serão reutilizados na Entrega 10.
-- [ ] Em TCC técnico, signos representam conceitos do domínio compreensíveis ao usuário, não apenas variáveis/estruturas internas.
-- [ ] Padrões como dashboard, relatório, filtros, administração e CRUD possuem objetivos e signos correspondentes.
-- [ ] A interface comunica não só o resultado técnico, mas também seu significado para a tarefa.
+- [x] Cenários de interação mostram alterações em relação aos cenários de problema.
+- [x] Cada solução individual identifica autor e cenário de origem.
+- [x] Tópicos/falas/signos são coerentes com objetivos do usuário.
+- [x] Mapas individuais foram consolidados.
+- [x] O esquema de signos está em uma tabela única e sem duplicações conceituais.
+- [x] Nomes de objetivos/signos serão reutilizados na Entrega 10.
+- [x] Em TCC técnico, signos representam conceitos do domínio compreensíveis ao usuário, não apenas variáveis/estruturas internas.
+- [x] Padrões como dashboard, relatório, filtros, administração e CRUD possuem objetivos e signos correspondentes.
+- [x] A interface comunica não só o resultado técnico, mas também seu significado para a tarefa.
