@@ -1,7 +1,7 @@
 # Entrega 9 — Modelo conceitual e design centrado na comunicação
 
-**Data:** {{dd/mm/aaaa}}  
-**Status:** ⬜ não iniciada  
+**Data:** 26/11/2026
+**Status:** 🟩
 **Responsabilidade:** soluções individuais, com consolidação da equipe para mapa de objetivos e esquema de signos.
 
 ## Objetivo da atividade
@@ -34,11 +34,15 @@ Para cada cenário de problema, produza uma versão em que a solução já pode 
 
 Camila (P01) percebe a falta da mochila ao se preparar para sair do campus. Ela lembra de três ambientes visitados, mas não sabe em qual deles estava com a mochila pela última vez.
 
-Lucas (P02) encontra uma mochila em uma área de circulação enquanto vai para outra atividade. **Ele abre o aplicativo de Achados e Perdidos da FEI, clica no botão "Registrar item encontrado", e preenche as informações do achado: Categoria - prédio K, Descrição - "mochila vermelha da Nike", Local: prédio K. Lucas também clica no botão "Tirar foto", e adiciona uma foto da mochila ao registro. Depois de cadastrar o item, Lucas leva a mochila até o setor de achados e perdidos e entrega a Marina**
+Lucas (P02) encontra uma mochila em uma área de circulação enquanto vai para outra atividade. **Ele abre o aplicativo de Achados e Perdidos da FEI, clica no botão "Registrar item encontrado", e preenche as informações do achado: Categoria - Acessórios, Descrição - "mochila vermelha da Nike", Local: prédio K. Lucas também clica no botão "Tirar foto", e adiciona uma foto da mochila ao registro. Depois de cadastrar o item, Lucas leva a mochila até o setor de achados e perdidos e entrega a Marina**
 
- **Camila abre o aplicativo de Achados e Perdidos FEI, clica no botão de "Buscar item perdido". Camila digita o prédio K e data de ontem, pois é o ultimo lugar em que se lembra de estar com a mochila. Ela visualiza todos os itens correspondentes a busca, e identifica um item com uma foto da sua mochila. Camila clica no item, e preenche o formulário de recuperação do item, preenche seu nome, seu telefone e uma foto antiga com a mochila. Após algumas horas, Camila recebe uma notificação do aplicativo "Temos novidade sobre sua solicitação". Camila abre o app, e clica em "Minhas solicitações", visualiza o retorno sobre o item solicitado e se dirige ao setor de achados e perdidos para retirar o item.**
- 
- **Marina, funcionária do setor de achados e perdidos, é informada pela Camila sobre sua busca, Marina confere a solicitação e compara o comprovante visualmente com o item encontrado. Marina confirma a correspondência e entrega a mochila para Camila.** 
+**Camila abre o aplicativo de Achados e Perdidos FEI, clica no botão de "Buscar item perdido". Camila digita o prédio K e data de ontem, pois é o ultimo lugar em que se lembra de estar com a mochila. Ela visualiza todos os itens correspondentes a busca, e identifica um item com uma foto da sua mochila. Camila clica no item, e preenche o formulário de recuperação do item, preenche seu nome, seu telefone e uma foto antiga com a mochila.**
+
+**Marina, funcionária do setor de achados e perdidos, recebe a solicitação de recuperação da Camila pelo aplicativo, confere a solicitação e compara o comprovante visualmente com o item encontrado. Marina confirma a correspondência e registra o resultado da análise no aplicativo.**
+
+**Após algumas horas, Camila recebe uma notificação do aplicativo "Temos novidade sobre sua solicitação". Camila abre o app, e clica em "Minhas solicitações", visualiza o retorno sobre o item solicitado e se dirige ao setor de achados e perdidos para retirar o item.**
+
+**Marina entrega a mochila para Camila.**
 
 ### Diferenças relevantes
 
@@ -65,46 +69,62 @@ Lucas (P02) encontra uma mochila em uma área de circulação enquanto vai para 
 | > Examinar itens encontrados | U: Esse **item perdido**, parece ser da minha mochila. Quero saber mais sobre esse item.<br>D: Esta é a **descrição do item** e o **local onde foi encontrado**.<br>U: É a minha mochila. | Permitir o reconhecimento do objeto perdido. |
 | **Solicitar recuperação do item (Camila P01)** | U: Quero solicitar a **recuperação do item perdido**, minha mochila. | Iniciar a solicitação de recuperação. |
 | > Informar dados da solicitação | D: Qual é o seu **nome**, seu **telefone** e qual **comprovante de propriedade** você pode apresentar?<br>U: Meu nome é Camila. Vou informar meu telefone e enviar uma foto antiga minha com a mochila.<br>D: Sua **solicitação de recuperação** foi enviada. | Fornecer informações para verificar a propriedade do objeto. |
-| **Acompanhar solicitação (Camila P01)** | D: Temos uma **novidade sobre sua solicitação**.<br>U: Quero consultar minhas solicitações. | Comunicar uma atualização à usuária. |
-| > Consultar retorno da solicitação | D: Consulte o **retorno da solicitação** de recuperação da mochila.<br>U: Vou ao setor de **achados e perdidos** para retirar meu item. | Orientar a usuária sobre a continuidade da recuperação. |
 | **Verificar propriedade do item (Marina P03)** | U: Quero consultar a **solicitação de recuperação** da Camila.<br>D: Estes são os **dados da solicitação** e o **comprovante de propriedade** apresentado. | Auxiliar a funcionária na verificação da propriedade. |
 | > Examinar comprovante de propriedade | U: O **comprovante de propriedade** corresponde ao objeto encontrado. | Verificar a correspondência antes da devolução física. |
+| **Acompanhar solicitação (Camila P01)** | D: Temos uma **novidade sobre sua solicitação**.<br>U: Quero consultar minhas solicitações. | Comunicar uma atualização à usuária. |
+| > Consultar retorno da solicitação | D: Consulte o **retorno da solicitação** de recuperação da mochila.<br>U: Vou ao setor de **achados e perdidos** para retirar meu item. | Orientar a usuária sobre a continuidade da recuperação. |
+
 
 ## 3. Mapa de objetivos
 
 Cada integrante apresenta seu mapa e a equipe cria um **mapa consolidado**, eliminando duplicidades e resolvendo conflitos de nomenclatura.
 
-![Mapa consolidado](../assets/09_modelo_conceitual/mapa_objetivos.svg)
+![Mapa consolidado](../assets/09_modelo_conceitual/mapa_objetivos.png)
 
 ### Dicionário de objetivos
 
 | ID | Objetivo | Persona(s) | Cenário(s) | Prioridade |
 |---|---|---|---|---|
-| O01 | {{...}} | {{P01}} | {{CI01}} | {{...}} |
+| O01 | Registrar item encontrado | P02 | CI01 | Alta |
+| O02 | Preencher informações solicitadas | P02 | CI01 | Alta |
+| O03 | Buscar item perdido | P01 | CI01 | Alta |
+| O04 | Consultar detalhes do item | P01 | CI01 | Alta |
+| O05 | Recuperar item | P01 | CI01 | Alta |
+| O06 | Registrar solicitação de recuperação | P01 | CI01 | Alta |
+| O07 | Verificar propriedade do item | P03 | CI01 | Alta |
+| O08 | Examinar comprovante de propriedade | P03 | CI01 | Alta |
+| O09 | Acompanhar solicitação | P01 | CI01 | Média |
 
 ## 4. Esquema conceitual de signos
 
 Consolide as informações em **uma tabela única**.
 
-| Grupo | Signo | Origem | Observações/semantica | Tipo de conteudo | Restrição | Valor padrão | Prevenção | Recuperação |
+| Grupo | Signo | Origem | Observações/semântica | Tipo de conteúdo | Restrição | Valor padrão | Prevenção | Recuperação |
 |---|---|---|---|---|---|---|---|---|
-| Item (I) | Registrar item (I) | dominio | Item encontrado | Entidade | — | — | Conferir informações antes do registro | Permitir edição do registro |
-| Item (I) | descrição | dominio | Caracteristicas do item encontrado | Texto | Não nulo | — | Indicar preenchimento obrigatorio | Permitir correção da descrição |
-| Item (I) | local | dominio | Local onde o item foi encontrado | Texto | Local valido no campus | — | Disponibilizar lista de locais | Permitir alteração do local |
-| Item (I) | data | dominio | Data em que o item foi encontrado | Data | Não pode ser futura | Data atual | Impedir seleção de datas futuras | Permitir alteração da data |
-| Item (I) | contato | dominio | Contato de quem encontrou o item | Texto | Formato valido | — | Validar formato do contato | Permitir correção do contato |
-| Item (I) | observações | dominio | Informações complementares sobre o item | Texto | Opcional | — | — | Permitir edição |
-| Item (I) | foto | dominio | Foto do item encontrado | Imagem | Formato de imagem valido; opcional | — | Exibir previa da foto | Permitir substituir ou remover a foto |
-| Item (I) | Usuario (U) U.[nome, contato, telefone] | aplicação | Usuario que encontrou o item | Entidade | Usuario cadastrado | Usuario autenticado | Vincular ao usuario autenticado | Permitir correção dos dados de contato |
-| Formulario (F) | Formulario de recuperação (F) | aplicação | Formulario de solicitação de recuperação do item | Entidade | Campos obrigatorios preenchidos | — | Validar campos antes do envio | Permitir correção dos campos |
-| Formulario (F) | comprovante de propriedade | aplicação | Foto que o usuario anexa no formulario de recuperação | Imagem | Não nulo | — | Validar arquivo e exibir previa | Permitir substituir o comprovante |
-| Formulario (F) | notificação da solicitação | aplicação | Mensagem recebida pelo usuario informando novidades sobre a solicitação | Entidade | Vinculada a uma solicitação | — | Associar a notificação a solicitação correta | Permitir consultar o retorno em Minhas solicitações |
-| Formulario (F) | Usuario (U) U.[nome, contato, telefone] | aplicação | Usuario que recupera o item | Entidade | Usuario cadastrado | Usuario autenticado | Identificar o usuario solicitante | Permitir correção dos dados |
-| Usuario (U) | Usuario (U) | aplicação | Usuario do aplicativo | Entidade | — | — | Validar dados de identificação | Permitir atualização dos dados |
-| Usuario (U) | nome do usuario | dominio | Nome preenchido em F | Texto | Não nulo | — | Indicar preenchimento obrigatorio | Permitir correção do nome |
-| Usuario (U) | contato do usuario | dominio | Contato do usuario preenchido em F | Texto | Formato valido | — | Validar formato do contato | Permitir correção do contato |
-| Usuario (U) | telefone do usuario | dominio | Telefone adicionado pelo usuario no formulario de recuperação | Texto | Telefone valido e não nulo | — | Utilizar mascara de telefone | Permitir correção do telefone |
+| Item (I) | Item encontrado (I) | domínio | Objeto encontrado no campus | Entidade | — | — | Conferir informações antes do registro | Permitir edição do registro |
+| Item (I) | categoria | domínio | Categoria do item encontrado | Texto | — | — | — | — |
+| Item (I) | descrição | domínio | Características do item encontrado | Texto | Não nulo | — | Indicar preenchimento obrigatório | Permitir correção da descrição |
+| Item (I) | local do achado | domínio | Local onde o item foi encontrado | Texto | Local válido no campus | — | Disponibilizar lista de locais | Permitir alteração do local |
+| Item (I) | foto | domínio | Imagem do item encontrado | Imagem | Formato de imagem válido; opcional | — | Exibir prévia da foto | Permitir substituir ou remover a foto |
+| Item (I) | confirmação de registro | aplicação | Informação de que o item foi registrado | Texto | — | — | — | — |
+| Busca (B) | local da perda | domínio | Local onde o usuário acredita ter perdido o item | Texto | — | — | — | — |
+| Busca (B) | data da perda | domínio | Data em que o usuário acredita ter perdido o item | Data | — | — | — | — |
+| Busca (B) | itens encontrados | aplicação | Itens correspondentes aos critérios de busca informados | Lista de I | — | — | — | — |
+| Formulário (F) | solicitação de recuperação (F) | aplicação | Solicitação de recuperação de um item perdido | Entidade | Campos obrigatórios preenchidos | — | Validar campos antes do envio | Permitir correção dos campos |
+| Formulário (F) | Item encontrado (I) | domínio | Item cuja recuperação foi solicitada | Entidade | — | — | — | — |
+| Formulário (F) | Usuário (U) | aplicação | Usuário que solicita a recuperação do item | Entidade | — | — | — | — |
+| Formulário (F) | comprovante de propriedade | domínio | Foto apresentada pelo solicitante para comprovar a propriedade do item | Imagem | Não nulo | — | Validar arquivo e exibir prévia | Permitir substituir o comprovante |
+| Formulário (F) | confirmação de envio | aplicação | Informação de que a solicitação de recuperação foi enviada | Texto | — | — | — | — |
+| Formulário (F) | notificação da solicitação | aplicação | Mensagem que informa uma novidade sobre a solicitação | Texto | Vinculada a uma solicitação | — | Associar a notificação à solicitação correta | Permitir consultar o retorno em Minhas solicitações |
+| Formulário (F) | minhas solicitações | aplicação | Solicitações de recuperação realizadas pelo usuário | Lista de F | — | — | — | — |
+| Formulário (F) | retorno da solicitação | aplicação | Resultado da análise comunicado ao solicitante | Texto | — | — | — | — |
+| Formulário (F) | correspondência do comprovante | domínio | Resultado da comparação entre o comprovante de propriedade e o item encontrado, realizada pela funcionária | Booleano | — | — | — | — |
+| Formulário (F) | local de retirada | domínio | Setor de achados e perdidos onde o item será retirado | Texto | — | — | — | — |
+| Usuário (U) | Usuário (U) | aplicação | Usuário do aplicativo | Entidade | — | — | Validar dados de identificação | Permitir atualização dos dados |
+| Usuário (U) | nome do usuário | domínio | Nome informado no formulário de recuperação | Texto | Não nulo | — | Indicar preenchimento obrigatório | Permitir correção do nome |
+| Usuário (U) | telefone do usuário | domínio | Telefone informado no formulário de recuperação | Texto | Telefone válido e não nulo | — | Utilizar máscara de telefone | Permitir correção do telefone |
 
+**Siglas:** I — Item; B — Busca; F — Formulário de recuperação; U — Usuário.
 ### Regras para os signos
 
 - Use o vocabulário do domínio do usuário.
