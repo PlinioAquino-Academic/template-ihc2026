@@ -53,23 +53,22 @@ Lucas (P02) encontra uma mochila em uma área de circulação enquanto vai para 
 
 ## 2. Design centrado na comunicação
 
-**Nome do cenário:** CI01 — Informações que não se encontram
+**Nome do cenário:** CI01 – Recuperação de uma mochila perdida.
 
 | Tópico > subtópico | Falas e signos envolvidos | Intenção/efeito esperado |
 |---|---|---|
-| Registrar item encontrado | U: Encontrei um objeto e quero registrá-lo. / D: Registrar item encontrado. | Permitir o registro de objetos encontrados no campus. |
-| > Preencher informações | D: Categoria, descrição, local, data, contato e observações. / U: Informa os dados do item encontrado. | Centralizar as informações sobre o achado. |
-| > Adicionar foto | D: Tirar foto. / U: Fotografa a mochila. | Facilitar a identificação visual do item. |
-| Buscar item perdido | U: Quero encontrar minha mochila. / D: Buscar item perdido. | Permitir a localização de objetos perdidos. |
-| > Informar local e data | D: Local e data. / U: Informa o prédio K e a data de ontem. | Restringir os resultados da busca. |
-| > Visualizar resultados | D: Resultados da busca. / U: Identifica a mochila pela foto. | Facilitar o reconhecimento do item perdido. |
-| Solicitar recuperação | U: Quero recuperar este item. / D: Formulário de recuperação do item. | Permitir que o usuário solicite a devolução. |
-| > Preencher formulário | D: Nome, telefone e comprovante de propriedade. / U: Preenche os dados e anexa uma foto antiga com a mochila. | Fornecer informações para verificar a propriedade do item. |
-| Analisar solicitação | U: Marina confere a solicitação e o comprovante. / D: Informações da solicitação de recuperação. | Verificar a correspondência e evitar devoluções incorretas. |
-| Acompanhar solicitação | D: Temos novidade sobre sua solicitação. / U: Acessa Minhas solicitações. | Informar o usuário sobre o andamento da recuperação. |
-| > Consultar retorno | D: Resultado da análise da solicitação. / U: Consulta o retorno e dirige-se ao setor de achados e perdidos. | Orientar o usuário para a recuperação do item. |
-
-**Convenção:** `U` = usuário; `D` = preposto do designer/sistema, conforme a abordagem de Engenharia Semiótica adotada na disciplina.
+| **Registrar item encontrado (Lucas P01)** | U: Encontrei uma **mochila** no campus e quero registrá-la. | Iniciar o registro do objeto encontrado. |
+| > Informar dados do item | D: Qual é a **categoria**, a **descrição** e o **local** onde encontrou o item?<br>U: É uma mochila vermelha da Nike, encontrada no prédio K. | Fornecer informações para identificação do objeto. |
+| > Complementar dados do item | D: Você pode adicionar uma **foto do item** para facilitar sua identificação.<br>U: Vou adicionar uma foto da mochila.<br>D: O **item foi registrado**. | Facilitar o reconhecimento do objeto e confirmar o registro. |
+| **Buscar item perdido (Camila P02)** | U: Perdi minha **mochila** e quero encontrá-la. | Iniciar a busca pelo objeto perdido. |
+| > Informar critérios de busca | D: Em qual **local** e em qual **data** você acredita ter perdido o item?<br>U: No prédio K, ontem.<br>D: Estes são os **itens encontrados** que correspondem à sua busca. | Restringir os resultados conforme as informações fornecidas. |
+| > Examinar itens encontrados | U: Essa **foto** parece ser da minha mochila. Quero saber mais sobre esse item.<br>D: Esta é a **descrição do item** e o **local onde foi encontrado**.<br>U: É a minha mochila. | Permitir o reconhecimento do objeto perdido. |
+| **Solicitar recuperação do item (Camila P02)** | U: Quero solicitar a **recuperação da mochila**. | Iniciar a solicitação de recuperação. |
+| > Informar dados da solicitação | D: Qual é o seu **nome**, seu **telefone** e qual **comprovante de propriedade** você pode apresentar?<br>U: Meu nome é Camila. Vou informar meu telefone e enviar uma foto antiga minha com a mochila.<br>D: Sua **solicitação de recuperação** foi enviada. | Fornecer informações para verificar a propriedade do objeto. |
+| **Acompanhar solicitação (Camila P02)** | D: Temos uma **novidade sobre sua solicitação**.<br>U: Quero consultar minhas solicitações. | Comunicar uma atualização à usuária. |
+| > Consultar retorno da solicitação | D: Consulte o **retorno da solicitação** de recuperação da mochila.<br>U: Vou ao setor de **achados e perdidos** para retirar meu item. | Orientar a usuária sobre a continuidade da recuperação. |
+| **Verificar propriedade do item (Marina P03)** | U: Quero consultar a **solicitação de recuperação** da Camila.<br>D: Estes são os **dados da solicitação** e o **comprovante de propriedade** apresentado. | Auxiliar a funcionária na verificação da propriedade. |
+| > Examinar comprovante de propriedade | U: O **comprovante de propriedade** corresponde ao objeto encontrado. | Verificar a correspondência antes da devolução física. |
 
 ## 3. Mapa de objetivos
 
